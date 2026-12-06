@@ -1,6 +1,6 @@
 # Design++ 设计灵感库
 
-瑶叶整理的 53 个设计灵感网站，分成 10 个方向。Design+ 的全新版本，按滚动驱动的 3D 卡片叙事重做。
+瑶叶整理的 54 个设计灵感网站，分成 10 个方向。Design+ 的全新版本，按滚动驱动的 3D 卡片叙事重做。
 
 - 线上地址：https://yaoyepro.github.io/design-plus-plus/
 - 内容与链接来源：`yaoyepro/design-plus-source-2026-11-09`（`data.js` 原样沿用）

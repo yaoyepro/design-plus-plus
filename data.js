@@ -1,4 +1,4 @@
-/* Design+ 瑶叶设计灵感库: 53 sites in 10 groups plus a picks shelf. Original ten adapted from Dreameryanyan's post on X. */
+/* Design+ 瑶叶设计灵感库: 54 sites in 10 groups plus a picks shelf. Original ten adapted from Dreameryanyan's post on X. */
 window.EYEWASH_SITES = [
   /* 精选（同时归入各自分类） */
   { id: 'motionsites', name: 'MotionSites', url: 'https://motionsites.ai/', domain: 'motionsites.ai', tag: '动态首屏', groups: ['web', 'motion', 'ai', 'pick'], mood: '让首屏动起来',
@@ -51,9 +51,14 @@ window.EYEWASH_SITES = [
     desc: '一个持续更新的视觉档案，海报、品牌、字体与网页混在一起，适合跳出屏幕的惯性，换个角度找灵感。',
     quote: '换一个媒介看设计，常常会有新的发现。', use: '想给网页带一点平面设计的味道时。',
     kw: 'searchsystem search system 平面 品牌 排版 海报 字体 视觉 档案' },
+  { id: 'promptmotion', name: 'Prompt Motion', url: 'https://prompt-motion.com/', domain: 'prompt-motion.com', tag: '动效提示词', groups: ['motion', 'ai', 'pick'], mood: '照着做出一支片子',
+    line: 'AI 动态图形提示词库，每支片子旁边都放着能直接复制的提示词。',
+    desc: '收录用 Claude 做出来的动态图形短片，每条都附上原始提示词或技能。看中一段节奏、转场或排版，可以复制提示词，再改成自己的内容。',
+    quote: '先看见成品，再拿走做成它的那句话。', use: '想用 AI 做一支动效短片，却不知道提示词怎么写时。',
+    kw: 'prompt motion promptmotion 动效 动态图形 提示词 claude remotion hyperframes 短片 ai motion graphics' },
 
   /* 网页灵感 */
-  { id: 'godly', name: 'Recent / Godly', url: 'https://recent.design/', domain: 'recent.design', tag: '前沿网页', groups: ['web'], mood: '跳出舒适区',
+  { id: 'godly', name: 'Recent / Godly', url: 'https://recent.design/', domain: 'recent.design', tag: '前沿网页', groups: ['web', 'pick'], mood: '跳出舒适区',
     line: '大胆的视觉语言，跳出习惯的网页想象。',
     desc: '原名 Godly，现已更名 recent.design。很少见到千篇一律的模板，更多是突破常规的视觉语言、独特的交互方式和充满个性的表达。',
     quote: '看腻了四平八稳的设计，就来这里跳出自己的舒适区。', use: '想给作品注入更多个性之前，先来逛一圈。',
